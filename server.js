@@ -67,7 +67,7 @@ app.get('/', (req, res) => {
     </head>
     <body>
       <div class="container">
-        <h1>Hello from EC2</h1>
+        <h1>Hello from EC2 and Sanjay</h1>
         
         <div class="info-box">
           <div class="info-item">
